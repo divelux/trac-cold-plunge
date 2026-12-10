@@ -1,0 +1,12 @@
+/* Optional styling for the coldplunge plugin. Append to your wiki's local.css. */
+div.plungeice, div.plungetub {
+	margin: 0.8em 0;
+	padding: 0.4em 0.9em;
+	border-left: 4px solid #2a7ab0;
+	background: #f1f7fb;
+	max-width: 46em;
+}
+div.plungeice p, div.plungetub p { margin: 0.35em 0; }
+.plungeice-answer, .plungetub-answer { font-size: 1.1em; }
+.plungeice-note, .plungetub-note { color: #555; font-size: 0.9em; }
+.plungeice-warning, .plungetub-warning { color: #8a2b0f; }
