@@ -1,5 +1,7 @@
 # TracColdPlunge — ice and tub volume macros for Trac
 
+> Made by **DIVELUX Wellness** ([diveluxwellness.com](https://diveluxwellness.com/)) — a US store for portable cold plunge tubs, water chillers, portable saunas and red light therapy. Free tools: [diveluxwellness.com/tools](https://diveluxwellness.com/tools/).
+
 Two [Trac](https://trac.edgewall.org/) wiki macros for teams and clubs that
 keep notes on a cold plunge or ice bath (a gym, a sports team, a build log):
 
